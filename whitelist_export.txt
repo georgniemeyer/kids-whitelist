@@ -206,8 +206,6 @@ wattforum.de
 wdr.de
 wdrmaus.de
 westermann.de
-when done, **close this issue** to automatically merge checked items into `whitelist.txt`
-when done, **close this issue** to automatically merge checked items into whitelist.txt
 wilhelmsma.de
 windfinder.com
 windfinder.net
@@ -221,3 +219,7 @@ zdf-cdn.de
 zum.de
 zzzebra.de
 zzzepp.de
+jwplayer.com
+azurefd.net
+windows.net
+imigix.net
