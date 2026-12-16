@@ -73,6 +73,7 @@ hanisauland.de
 hansa-park.de
 heide-park.de
 helles-koepfchen.de
+hihaho.com
 hoerspielprojekt.de
 internet-abc.de
 janosch.de
@@ -92,6 +93,7 @@ kinderkultur-nord.de
 kindermuseum-hamburg.de
 kindernetnetz.de
 kindernetz.de
+kirche-entdecken.de
 klick-kindermuseum.de
 klicksafe.de
 klima-sucher.de
@@ -138,6 +140,7 @@ oetinger.de
 ohnsorg.de
 ohrenbaer.de
 onleihe.de
+openstreetmap.org
 orf.at
 ostsee-info-center.de
 ozeaneum.de
@@ -167,8 +170,8 @@ skaten-lernen.de
 sofatutor.com
 speicherstadtmuseum.de
 spotify.com
-spotifycdn.net
 spotifycdn.com
+spotifycdn.net
 srf.ch
 starke-kids.de
 static-kika.de
@@ -202,8 +205,12 @@ wasistwas.de
 wattforum.de
 wdr.de
 wdrmaus.de
+westermann.de
+when done, **close this issue** to automatically merge checked items into `whitelist.txt`
 when done, **close this issue** to automatically merge checked items into whitelist.txt
 wilhelmsma.de
+windfinder.com
+windfinder.net
 wunderwerkstatt.de
 wunderwigwam.de
 wwf-junior.de

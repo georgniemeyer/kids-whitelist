@@ -84,6 +84,7 @@ kakadu.de
 kinder-ministerium.de
 kindernetnetz.de
 kindernetz.de
+kirche-entdecken.de
 klima-sucher.de
 klimahaus-bremerhaven.de
 kosmos.de
@@ -130,6 +131,7 @@ scroller.de
 seehundstation-norddeich.de
 seitenstark.de
 sofatutor.com
+spotify.com
 srf.ch
 starke-kids.de
 stiftunglesung.de
@@ -151,6 +153,8 @@ w3.org
 waddensea-worldheritage.org
 wasistwas.de
 wattforum.de
+westermann.de
+when done, **close this issue** to automatically merge checked items into `whitelist.txt`
 when done, **close this issue** to automatically merge checked items into whitelist.txt
 wilhelmsma.de
 wunderwerkstatt.de
@@ -182,8 +186,6 @@ wdrmaus.de
 hoerspielprojekt.de
 junge-klassik.de
 lustiges-taschenbuch.de
-spotify.com
-antolin.westermann.de
 
 # ==========================================
 # KATEGORIE: 06. Hobby, Sport, Tiere & Natur
@@ -246,8 +248,8 @@ googleapis.com
 gstatic.com
 jsdelivr.net
 scdn.co
-spotifycdn.net
 spotifycdn.com
+spotifycdn.net
 static-zdf.de
 unpkg.com
 vimeocdn.com
@@ -261,11 +263,13 @@ github.com
 github.io
 githubassets.com
 githubusercontent.com
+hihaho.com
 lerntraining.de
 mentimeter.com
+openstreetmap.org
 phase-6.de
 tipp10.com
 vimeo.com
 windfinder.com
 windfinder.net
-openstreetmap.org
+
