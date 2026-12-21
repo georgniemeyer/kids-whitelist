@@ -258,12 +258,16 @@ zdf-cdn.de
 # ==========================================
 # KATEGORIE: 12. Persönliche Custom Domains
 # ==========================================
+azurefd.net
 checky-kinderzeitung.de
 github.com
 github.io
 githubassets.com
 githubusercontent.com
 hihaho.com
+imgix.net
+jwplayer.com
+jwpsrv.com
 lerntraining.de
 mentimeter.com
 openstreetmap.org
@@ -272,4 +276,5 @@ tipp10.com
 vimeo.com
 windfinder.com
 windfinder.net
+windows.net
 

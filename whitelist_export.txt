@@ -9,6 +9,7 @@ arena-verlag.de
 arriba-erlebnisbad.de
 asterix.com
 auswandererhaus-bremerhaven.de
+azurefd.net
 basteln-gestalten.de
 baudichschlau.de
 beltz.de
@@ -75,6 +76,7 @@ heide-park.de
 helles-koepfchen.de
 hihaho.com
 hoerspielprojekt.de
+imgix.net
 internet-abc.de
 janosch.de
 jim-knopf.de
@@ -84,6 +86,8 @@ jugend-museum.de
 jugendfeuerwehr.de
 junge-klassik.de
 jusprog.de
+jwplayer.com
+jwpsrv.com
 kakadu.de
 ki-kindgerecht.de
 kika.de
@@ -206,9 +210,12 @@ wattforum.de
 wdr.de
 wdrmaus.de
 westermann.de
+when done, **close this issue** to automatically merge checked items into `whitelist.txt`
+when done, **close this issue** to automatically merge checked items into whitelist.txt
 wilhelmsma.de
 windfinder.com
 windfinder.net
+windows.net
 wunderwerkstatt.de
 wunderwigwam.de
 wwf-junior.de
@@ -219,7 +226,3 @@ zdf-cdn.de
 zum.de
 zzzebra.de
 zzzepp.de
-jwplayer.com
-azurefd.net
-windows.net
-imigix.net
